@@ -1,0 +1,27 @@
+{
+    "remotePath": "./htdocs/ejercicio1local",
+    "host": "ftpupload.net",
+    "username": "if0_39956386",
+    "password": "GZ3BCcniHYOv",
+    "port": 21,
+    "secure": false,
+    "protocol": "ftp",
+    "uploadOnSave": true,
+    "passive": false,
+    "debug": false,
+    "privateKeyPath": null,
+    "passphrase": null,
+    "agent": null,
+    "allow": [],
+    "ignore": [
+        "\\.vscode",
+        "\\.git",
+        "\\.DS_Store"
+    ],
+    "generatedFiles": {
+        "extensionsToInclude": [
+            ""
+        ],
+        "path": ""
+    }
+}
